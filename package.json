@@ -3,7 +3,7 @@
 	"version": "0.1.0",
 	"description": "跨城会合点规划 Agent：4 个工具封装高德公交接口，清单→圈定→探测→选城两段式工作流，附 8 场景可复现评测",
 	"license": "MIT",
-	"author": "Chen Mingqi <batter2698@foxmail.com>",
+	"author": "Retr10-1",
 	"private": true,
 	"type": "module",
 	"engines": {
