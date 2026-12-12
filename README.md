@@ -1,4 +1,4 @@
-# meet-agent
+# meetpoint-agent
 
 基于 [pi](https://github.com/badlogic/pi-mono) SDK 构建的会议点规划 agent：给两位出发点 A/B，自动完成「候选会合点/会合城市生成 → 双向公共交通查询 → 事实对比与取舍」的规划流程——跨城结论精确到城市级，近距离落到具体会合点。
 
