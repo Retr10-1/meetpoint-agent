@@ -4,7 +4,7 @@ node_modules/
 # 高德响应磁盘缓存
 .cache/
 
-# 密钥与环境变量（AMAP_KEY 等绝不入库）
+# 密钥与环境变量
 .env
 .env.*
 
@@ -22,9 +22,5 @@ Thumbs.db
 # 本地临时文件
 .tmp/
 
-# 评测运行日志（latest.json / latest.md 需保留并提交）
+# 评测运行日志
 eval/results/*.log
-
-# 个人求职材料：简历 bullet 与面试问答，不随仓库发布
-docs/interview-qa.md
-docs/resume-bullets.md
